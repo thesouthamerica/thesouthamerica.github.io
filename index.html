@@ -1,1 +1,145 @@
-hello world
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Esportes Radicais</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#111;
+    color:white;
+}
+
+/* Cabeçalho */
+header{
+    background:linear-gradient(90deg,#ff4d00,#ffae00);
+    padding:20px;
+    text-align:center;
+}
+
+header h1{
+    margin:0;
+    font-size:40px;
+}
+
+/* Menu */
+nav{
+    background:#222;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffae00;
+}
+
+/* Seção principal */
+.container{
+    max-width:1100px;
+    margin:auto;
+    padding:20px;
+}
+
+/* Cards */
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.card{
+    background:#1b1b1b;
+    border-radius:10px;
+    overflow:hidden;
+    width:300px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card h3{
+    margin:10px;
+}
+
+.card p{
+    margin:10px;
+    font-size:14px;
+}
+
+/* Rodapé */
+footer{
+    text-align:center;
+    padding:15px;
+    background:#222;
+    margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Esportes Radicais</h1>
+<p>Adrenalina, aventura e superação</p>
+</header>
+
+<nav>
+<a href="#">Início</a>
+<a href="#">Esportes</a>
+<a href="#">Galeria</a>
+<a href="#">Contato</a>
+</nav>
+
+<div class="container">
+
+<h2>Os esportes mais emocionantes</h2>
+<p>Os esportes radicais são atividades que envolvem velocidade, altura ou grande esforço físico, trazendo muita adrenalina para quem pratica.</p>
+
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+<h3>Skate</h3>
+<p>O skate é um dos esportes urbanos mais populares, cheio de manobras radicais e estilo.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+<h3>Surf</h3>
+<p>O surf desafia as ondas do mar e exige equilíbrio, técnica e muita coragem.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1520975922284-5b8d2e4d5f5c">
+<h3>Mountain Bike</h3>
+<p>Trilhas, descidas rápidas e obstáculos fazem da mountain bike uma aventura incrível.</p>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>Site sobre Esportes Radicais | HTML & CSS</p>
+</footer>
+
+</body>
+</html>
